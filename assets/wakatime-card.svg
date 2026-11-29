@@ -90,25 +90,25 @@
           data-testid="lang-progress"
           x="0.0"
           y="0"
-          width="233.38"
+          width="227.72"
           height="8"
           fill="#858585"
         />
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="233.38"
+          x="227.72"
           y="0"
-          width="14.12"
+          width="18.93"
           height="8"
           fill="#083fa1"
         />
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="247.5"
+          x="246.65"
           y="0"
-          width="2.5"
+          width="3.35"
           height="8"
           fill="#cb171e"
         />
@@ -119,7 +119,7 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        Other 93.3% (12 hrs 57 mins)
+        Other 91.1% (9 hrs 25 mins)
       </text>
     </g>
   </g>
@@ -127,7 +127,7 @@
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#cb171e" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        YAML 1.0% (8 mins)
+        YAML 1.3% (8 mins)
       </text>
     </g>
   </g>
@@ -137,7 +137,7 @@
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#083fa1" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        Markdown 5.7% (47 mins)
+        Markdown 7.6% (47 mins)
       </text>
     </g>
   </g>
@@ -145,7 +145,7 @@
     <g class="stagger" style="animation-delay: 900ms">
       <circle cx="5" cy="6" r="5" fill="#00E5FF" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        Tracked: 13 hrs 52 mins
+        Tracked: 10 hrs 21 mins
       </text>
     </g>
   </g>
