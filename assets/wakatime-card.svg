@@ -90,34 +90,16 @@
           data-testid="lang-progress"
           x="0.0"
           y="0"
-          width="226.03"
+          width="245.47"
           height="8"
           fill="#858585"
         />
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="226.03"
+          x="245.47"
           y="0"
-          width="19.18"
-          height="8"
-          fill="#083fa1"
-        />
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="245.21"
-          y="0"
-          width="3.4"
-          height="8"
-          fill="#cb171e"
-        />
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="248.61"
-          y="0"
-          width="1.4"
+          width="4.53"
           height="8"
           fill="#858585"
         />
@@ -128,15 +110,7 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        Other 90.4% (9 hrs 14 mins)
-      </text>
-    </g>
-  </g>
-<g transform="translate(0, 25)">
-    <g class="stagger" style="animation-delay: 750ms">
-      <circle cx="5" cy="6" r="5" fill="#cb171e" />
-      <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        YAML 1.4% (8 mins)
+        Other 98.2% (3 hrs 6 mins)
       </text>
     </g>
   </g>
@@ -144,17 +118,9 @@
         <g transform="translate(150, 0)">
 <g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 600ms">
-      <circle cx="5" cy="6" r="5" fill="#083fa1" />
-      <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        Markdown 7.7% (47 mins)
-      </text>
-    </g>
-  </g>
-<g transform="translate(0, 25)">
-    <g class="stagger" style="animation-delay: 900ms">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        SQL 0.6% (3 mins)
+        SQL 1.8% (3 mins)
       </text>
     </g>
   </g>
