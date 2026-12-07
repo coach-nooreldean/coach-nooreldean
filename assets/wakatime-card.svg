@@ -90,16 +90,7 @@
           data-testid="lang-progress"
           x="0.0"
           y="0"
-          width="241.57"
-          height="8"
-          fill="#858585"
-        />
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="241.57"
-          y="0"
-          width="8.43"
+          width="250.0"
           height="8"
           fill="#858585"
         />
@@ -110,7 +101,7 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        Other 96.6% (1 hr 38 mins)
+        Coding Active 100.0% (0 secs)
       </text>
     </g>
   </g>
@@ -118,9 +109,9 @@
         <g transform="translate(150, 0)">
 <g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 600ms">
-      <circle cx="5" cy="6" r="5" fill="#858585" />
+      <circle cx="5" cy="6" r="5" fill="#00E5FF" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        SQL 3.4% (3 mins)
+        Tracked: 0 secs
       </text>
     </g>
   </g>
