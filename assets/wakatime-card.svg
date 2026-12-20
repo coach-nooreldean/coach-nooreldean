@@ -90,25 +90,25 @@
           data-testid="lang-progress"
           x="0.0"
           y="0"
-          width="238.97"
+          width="206.0"
           height="8"
           fill="#858585"
         />
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="238.97"
+          x="206.0"
           y="0"
-          width="8.55"
+          width="37.7"
           height="8"
           fill="#858585"
         />
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="247.52"
+          x="243.7"
           y="0"
-          width="2.48"
+          width="6.3"
           height="8"
           fill="#3572A5"
         />
@@ -119,7 +119,7 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        Other 95.6% (7 hrs 11 mins)
+        Other 82.4% (5 hrs 20 mins)
       </text>
     </g>
   </g>
@@ -127,7 +127,7 @@
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        Python 1.0% (4 mins)
+        Python 2.5% (9 mins)
       </text>
     </g>
   </g>
@@ -137,7 +137,7 @@
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        Bash 3.4% (15 mins)
+        Bash 15.1% (58 mins)
       </text>
     </g>
   </g>
@@ -145,7 +145,7 @@
     <g class="stagger" style="animation-delay: 900ms">
       <circle cx="5" cy="6" r="5" fill="#00E5FF" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        Tracked: 7 hrs 31 mins
+        Tracked: 6 hrs 28 mins
       </text>
     </g>
   </g>
